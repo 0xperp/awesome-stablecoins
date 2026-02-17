@@ -113,10 +113,11 @@ Stablecoins algorithmic or otherwise generally fit into a few categories as deta
 - [Coingecko List of Seniorage Shares](https://www.coingecko.com/en/categories/seigniorage) 
 
 ## Other
-- [Stablecoin Growth from the Block](https://www.theblockcrypto.com/data/decentralized-finance/stablecoins)) 
+- [Stablecoin Growth from the Block](https://www.theblockcrypto.com/data/decentralized-finance/stablecoins))
 - A minimal stablecoin [implementation](https://twitter.com/usmfum/status/1447437647727763456?s=20&t=XSjpNHcv6AQmL0LPz_r4jw)
   - [Dune Analytics](https://dune.xyz/itzler/usm)
 - [Rico Credit System](https://bank.dev)
+- [x402 Protocol](https://github.com/xpaysh/awesome-x402) - HTTP 402 payment protocol using USDC for programmatic machine-to-machine payments over standard HTTP on Base, Arbitrum, and other EVM chains
 
 ## Alternative Lists 
 - [Epiisteme/awesome-stablecoins](https://github.com/Epiisteme/awesome-stablecoins)
