@@ -117,6 +117,7 @@ Stablecoins algorithmic or otherwise generally fit into a few categories as deta
 - A minimal stablecoin [implementation](https://twitter.com/usmfum/status/1447437647727763456?s=20&t=XSjpNHcv6AQmL0LPz_r4jw)
   - [Dune Analytics](https://dune.xyz/itzler/usm)
 - [Rico Credit System](https://bank.dev)
+- [Sharpe Stablecoin Tracker](https://www.sharpe.ai/stablecoins) - Tracks stablecoin market cap, peg deviation, mechanism, and chain distribution.
 
 ## Alternative Lists 
 - [Epiisteme/awesome-stablecoins](https://github.com/Epiisteme/awesome-stablecoins)
